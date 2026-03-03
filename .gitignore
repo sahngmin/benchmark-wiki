@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local model checkpoints (very large, reproducible by download script)
+models/
+
+# WIKI pipeline-generated artifacts (from run_full_benchmark.py and downstream scripts)
+WIKI/embeddings_cache_*/
+WIKI/results_experiments_*/
+WIKI/RESULTS_with_HARDNEGATIVE/
+WIKI/RESULTS_with_HARDNEGATIVE_made/
+
+# Pipeline-generated dataset variants
+WIKI/data/dbpedia_style_400topics_*.jsonl
+
+# Common heavy artifacts
+*.pt
+*.bin
+*.safetensors
+*.onnx
+*.gguf
+
+# TAXONOMY benchmark-generated directories
+TAXONOMY/w*/
+TAXONOMY/* copy/
+
+# Runtime artifacts
+*.log
+nohup.out
